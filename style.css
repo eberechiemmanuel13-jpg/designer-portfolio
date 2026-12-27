@@ -1092,3 +1092,92 @@ footer {
         scroll-behavior: auto !important;
     }
 }
+
+
+/* Accessibility and finishing touches */
+:focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: 4px;
+}
+
+.nav-links a:focus-visible,
+.contact-socials a:focus-visible,
+.project-link:focus-visible {
+    color: #fff;
+}
+
+.project-card {
+    min-width: 0;
+}
+
+.project-info > div {
+    min-width: 0;
+}
+
+.project-link {
+    text-align: center;
+}
+
+.filter:focus-visible {
+    border-color: var(--blue);
+}
+
+@media (max-width: 700px) {
+    .hero h1 {
+        font-size: clamp(38px, 10vw, 48px);
+        letter-spacing: -1.8px;
+    }
+
+    .hero-visual {
+        width: 100%;
+        max-width: 100%;
+        transform: scale(0.78);
+        transform-origin: top center;
+        margin: -15px 0 -45px;
+    }
+
+    .floating-card {
+        padding: 12px 14px;
+    }
+
+    .card-design {
+        left: 0;
+    }
+
+    .card-code {
+        right: 0;
+    }
+
+    .project-image {
+        min-height: 250px;
+    }
+
+    .contact-buttons {
+        align-items: center;
+    }
+
+    .contact-buttons a {
+        text-align: center;
+    }
+}
+
+@media (max-width: 380px) {
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-buttons a,
+    .contact-buttons a {
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero-visual {
+        transform: scale(0.68);
+        margin: -35px 0 -75px;
+    }
+
+    .project-image {
+        height: 240px;
+    }
+}
